@@ -1,0 +1,28 @@
+# Dependencies and generated output
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+.turbo/
+*.log
+core.bundle.js
+# Local environment
+.env
+.env.*
+!.env.example
+!.env.dev.example
+!.env.prod.example
+# OS and IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# Release binaries and local data
+release/standalone/*
+!release/standalone/.gitkeep
+*.zip
+*.exe
